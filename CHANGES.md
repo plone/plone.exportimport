@@ -9,6 +9,18 @@
 
 <!-- towncrier release notes start -->
 
+## 2.3.1 (2026-12-14)
+
+
+### Bug fixes
+
+- Keep the UID of content in language-independent folders on export. Such content is now exported once, under its own UID, instead of once per language with a language suffix. Importing it again gives it back the UIDs it had, so references like ``resolveuid/<uid>-en`` keep working. Exports made by earlier versions still import as before. @ericof #122 #122
+
+
+### Internal
+
+- Update configuration files @plone 
+
 ## 2.3.0 (2026-11-03)
 
 
